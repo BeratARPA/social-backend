@@ -1,0 +1,13 @@
+{
+  "SmtpSettings": {
+    "Host": "smtp.gmail.com",
+    "Port": 587,
+    "Username": "help.iscsocialteam@gmail.com",
+    "Password": "***REMOVED***",
+    "From": "help.iscsocialteam@gmail.com"
+  },
+  "WhatsAppSettings": {
+    "BaseUrl": "https://wpapi.pro/api/v1/wp",
+    "ApiKey": "***REMOVED***"
+  }
+}
